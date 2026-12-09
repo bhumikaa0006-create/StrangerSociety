@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Welcome | Watch & Register</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #080d19;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 850px;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid #334155;
+      border-radius: 30px;
+      color: #38bdf8;
+      font-size: 13px;
+      margin-bottom: 22px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 46px);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    h1 span {
+      color: #38bdf8;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .video-box {
+      background: #111827;
+      padding: 12px;
+      border: 1px solid #263449;
+      border-radius: 18px;
+      box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .form-section {
+      margin-top: 30px;
+      padding: 25px;
+      background: #111827;
+      border: 1px solid #263449;
+      border-radius: 18px;
+    }
+
+    .form-section h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .form-section p {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 22px;
+      line-height: 1.6;
+    }
+
+    .form-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #0ea5e9;
+      color: white;
+      padding: 15px 35px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .form-btn:hover {
+      background: #0284c7;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(14,165,233,0.3);
+    }
+
+    .footer {
+      margin-top: 25px;
+      color: #64748b;
+      font-size: 12px;
+    }
+
+    @media(max-width: 600px) {
+      .video-box {
+        padding: 7px;
+      }
+
+      .form-section {
+        padding: 22px 15px;
+      }
+
+      .form-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="tag">WELCOME • WATCH • REGISTER</div>
+
+    <h1>Something <span>Exciting</span> Awaits!</h1>
+
+    <p class="subtitle">
+      Watch the video below to know more.
+      Once you're ready, complete the registration form.
+    </p>
+
+    <div class="video-box">
+
+      <video id="myVideo" autoplay muted playsinline controls>
+        <source src="https://res.cloudinary.com/kjpvc0d8/video/upload/v1796807698/IMG_2271_1.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+
+    </div>
+
+    <section class="form-section">
+
+      <h2>Ready to Get Started?</h2>
+
+      <p>
+        Fill in your basic details using the form below.
+        It will only take a minute!
+      </p>
+
+      <a
+        class="form-btn"
+        href="https://docs.google.com/forms/d/e/1FAIpQLSdbfaoEdGeSDn2q5_CgwI-Gxx7oLaNq1pnniw1X3y_K24dgpA/viewform?usp=header"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        Fill Registration Form →
+
+      </a>
+
+    </section>
+
+    <div class="footer">
+      Thank you for your time and participation.
+    </div>
+
+  </main>
+
+</body>
+</html>
